@@ -1,0 +1,162 @@
+@media (min-width: 450px) {
+
+    /* =================== */
+    /*       HEADER        */
+    /* =================== */
+
+    h1 {
+        font-size: 40px;
+    }
+
+    /* =================== */
+    /*     CLASS FIXE      */
+    /* =================== */
+
+    .hr__separation {
+        border: none;
+        height: 2px;
+        background-color: white;
+        width: 50%;
+        margin: 15px auto;
+    }
+
+    /* =================== */
+    /*      NAV MENU       */
+    /* =================== */
+
+    .nav__menu__li {
+        font-size: 20px;
+    }
+
+    /* =================== */
+    /*        MAIN         */
+    /* =================== */
+
+    .main__container {
+        height: 325vh;
+    }
+
+    /* ===================== */
+    /*  SECTION Présentation */
+    /* ===================== */
+
+    .main__section__container {
+        flex-direction: row;
+        padding: 10px 10px;
+    }
+
+    .img__main__section {
+        max-width: 360px;
+    }
+
+    .h2__main__section {
+        font-size: 16px;
+    }
+
+    .p__main_section {
+        font-size: 14px;
+        padding: 10px 10px;
+    }
+
+    /* ===================== */
+    /*      SECTION VIDEO    */
+    /* ===================== */
+
+    .main__video {
+        max-width: 4500px;
+        min-width: 450px;
+        max-height: 300px;
+        min-height: 300px;
+    }
+
+    .p__section__video {
+        font-size: 18px;
+    }
+
+    /* ===================== */
+    /*      SECTION AUDIO    */
+    /* ===================== */
+
+    .texte__audio {
+        font-size: 18px;
+
+    }
+
+    .lecteur__audio {
+        width: 50%;
+        height: 10vh;
+    }
+
+    .a__lienmp3 {
+        padding: 10px;
+        font-size: 15px;
+    }
+
+    /* ===================== */
+    /*     SECTION CARTE     */
+    /* ===================== */
+
+    .iframe__section__carte {
+        max-width: 500px;
+        min-width: 500px;
+        max-height: 250px;
+        min-height: 250px;
+    }
+
+    .p__carte {
+        font-size: 20px;
+
+    }
+
+    /* ===================== */
+    /*  SECTION FORMULAIRE   */
+    /* ===================== */
+
+    legend {
+        font-size: 14px;
+    }
+
+    .form__li {
+        font-size: 10px;
+    }
+
+    input {
+        font-size: 10px;
+    }
+
+    select {
+        font-size: 10px;
+    }
+
+    textarea {
+        font-size: 10px;
+    }
+
+    .form__container {
+        height: 95vh;
+        padding: 15px 200px;
+    }
+
+    .form__ul__container {
+        max-width: 250px;
+        min-width: 250px;
+        max-height: 280px;
+        min-height: 280px;
+        margin: 0px;
+        padding: 10px;
+    }
+
+    button {
+        font-size: 12px;
+    }
+
+/* ===================== */
+/*        FOOTER         */
+/* ===================== */
+
+footer {
+    height: 40vh;
+
+}
+
+}

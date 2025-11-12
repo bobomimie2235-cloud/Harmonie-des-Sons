@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harmonie des Sons</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&family=Momo+Trust+Display&family=Shadows+Into+Light&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/Exercice/Exo 014 Audio et Vidéo/exo14.css">
+    <link rel="stylesheet" href="/Exercice/Exo 014 Audio et Vidéo/exo14MQ.css">
+
+</head>
+
+<body>
+    <header>
+        <h1>Harmonie des Sons</h1>
+    </header>
+    <nav class="nav__container">
+        <ul class="nav__ul__menu">
+            <li class="nav__menu__li">Accueil</li>
+            <li class="nav__menu__li">Festival</li>
+            <li class="nav__menu__li">Boutique</li>
+            <li><a href="submenu">Informations</a>
+                <ul>
+                    <li><a class="nav__submenu__a" href="submenu">Site</a></li>
+                    <li><a class="nav__submenu__a" href="submenu">Artiste</a></li>
+                    <li><a class="nav__submenu__a" href="submenu">Date et Horaire</a></li>
+                    <li><a class="nav__submenu__a" href="submenu">Accès</a></li>
+                </ul>
+            </li>
+            <li class="nav__menu__li">Contact</li>
+        </ul>
+    </nav>
+    <main class="main__container">
+        <!-- Section présentant le Festival -->
+        <section class="main__section__container">
+            <img class="img__main__section" src="/Exercice/Exo 014 Audio et Vidéo/IMG Festival01.jpg"
+                title="Festival-2024" alt="Image non disponible">
+            <div class="div__main">
+                <h2 class="h2__main__section">Festival "Harmonie des Sons"</h2>
+                <p class="p__main_section">Découvrez le Festival : Lorem ipsum dolor sit amet, consectetur adipisicing
+                    elit. Fugit natus in at culpa pariatur ipsum et, id odio eius assumenda, modi quam dolorum aperiam
+                    aliquam excepturi. Aperiam odio repudiandae corporis!</p>
+            </div>
+        </section>
+        <hr class="hr__separation">
+        <!-- Section Vidéo du Festival -->
+        <section class="section__video__container">
+            <video class="main__video" controls poster="/Exercice/Exo 014 Audio et Vidéo/imgvid01.webp"
+                src="/Exercice/Exo 014 Audio et Vidéo/vid_hds01.mp4" type="video/mp4">Votre naviguateur ne supporte pas
+                la balise vidéo</video>
+            <p class="p__section__video">Découvrez les harmonies sonore de nos artistes !</p>
+        </section>
+        <hr class="hr__separation">
+        <!-- Section Audio du Festival -->
+        <figure class="figure__groupe__audio__container">
+            <figcaption class="texte__audio"><i>Ecouter un pure extrait d'harmonie:</i></figcaption>
+            <audio class="lecteur__audio" controls src="/Exercice/Exo 014 Audio et Vidéo/audio01.mp3"></audio>
+            <a class="a__lienmp3" href="/Exercice/Exo 014 Audio et Vidéo/audio01.mp3"> <b>Téléchargez extrait audio</b>
+            </a>
+        </figure>
+        <hr class="hr__separation">
+        <!-- Section Carte Interactive -->
+        <section class="main__section__carte__container">
+            <p class="p__carte">Venez découvrir le site du Festival !</p>
+            <iframe class="iframe__section__carte"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2780.5306882344066!2d-0.9534610244077643!3d45.82065667108201!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48016ca1e52337cd%3A0x910ef3febe689e4e!2sCh%C3%A2teau%20de%20M%C3%A9lusine%20et%20son%20parc%20de%20loisirs%20m%C3%A9di%C3%A9val!5e0!3m2!1sfr!2sfr!4v1762519609476!5m2!1sfr!2sfr"
+                style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+    </main>
+    <div class="form__container">
+        <form action="mailto:julien.bonnier@orange.fr" method="post" enctype="text/plain">
+            <fieldset>
+                <legend>Formulaire de Contact</legend>
+                <ul class="form__ul__container">
+                    <li class="form__li"><label for="name"><b>Nom et Prénom</b></label><br>
+                        <input type="text" id="name" name="nom" placeholder="Nom et Prénom">
+                    </li>
+                    <li class="form__li"><label for="eMail"><b>Email</b></label><br>
+                        <input type="email" id="email" name="email" placeholder="Email">
+                    </li>
+                    <li class="form__li"><label for="sujet"><b>Sujet :</b></label>
+                        <select id="sujet" name="sujet">
+                            <option value="festival">Festival</option>
+                            <option value="artiste">Artiste</option>
+                            <option value="acces">Accès</option>
+                            <option value="sur place">Sur Place</option>
+                        </select>
+                    </li>
+                    <li class="form__li"><label for="number"><b>Téléphone</b></label><br>
+                        <input type="number" id="number" name="number" placeholder="Téléphone">
+                    </li>
+                    <li class="form__li"><label for="message"><b>Message</b></label><br>
+                        <textarea id="message" rows="3" cols="30" placeholder="Ecrivez-nous"></textarea>
+                    </li>
+                    <li class="form__li"><input type="submit"><b>Envoyer</b></input></li>
+                    <li class="form__li"><button name="button"><b>Envoyez Formulaire</b></button></li>
+                </ul>
+            </fieldset>
+        </form>
+    </div>
+
+    <footer>
+        <div class="footer__contact">
+            <div class="footer__contact__mail">
+                <h5>contact</h5>
+                <p class="footer__paragraph__contact">jevoyage@adosdechameau.fr <br> 06 00 00 00 00</p>
+            </div>
+            <div">
+                <h5>suivez-moi</h5>
+                <div class="footer__icon"><span id="span__icon__footer" class="material-icons">
+                        cake
+                    </span>
+                    <span id="span__icon__footer" class="material-icons">
+                        face
+                    </span>
+                </div>
+        </div>
+        <div>
+            <div class="footer__copyright">
+                <hr id="footer__hr__copyright">
+                <p class="footer__paragraph__copyright">2020@Art'info</p>
+            </div>
+        </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
